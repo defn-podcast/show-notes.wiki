@@ -6,54 +6,33 @@ Check that input is set to MONO
 
 1 - 2 - 3 CLAP!!
 
-# Welcome (^VK ^RM) 
+# Welcome
 
-## Introductions (name check)
+### Introductions (name check)
 ^VK ^RM 
 
-## Show Agenda
+### Show Agenda
 ^VK Follow up
-Now listened to by RH - his Royal Highness
 
-## News & Events ^VK 
-http://clojutre.org/2016/ < September 10th Tampere, Finland
-EuroClojure in October
+## News & Events
+Upcoming in December  
+US - Clojure conj, Texas
+EU - Clojure exchange, London
 
-## Main discussion - Onyx
+Upcoming in February  
+EU - Clojured, Berlin  
 
-Introduce Michael and Lucas
-Congratulations on funding for Distributed Masonry (Gardner Vickers)!
-A brief bio/intro of Michael and Lucas 
-Some conversation starters:
-How did you get into Clojure?
-What is Onyx? 
-What are the typical use cases of onyx?
-Compare to Spark/Flink/Storm/Heron .. etc.
-Challenges of Distributed Computing and what Clojure brings to the table
-Building Onyx Apps
-Deployment - cluster support?
-Tooling - monitoring?
-Interop with other techs in the same space: Kafka/Datomic/S3 etc.
-Jepsen testing … 
-Who is using Onyx and how … ^LB
-Future Plans for Onyx ^MD
+
+## Main discussion - Arne  
 
 ## Endnotes
-Posting shownotes to defn.audio
-MP3 on soundcloud
-Also on itunes
+Posting shownotes to defn.audio  
+MP3 on soundcloud  
+Also on itunes  
 
 
 ## Links 
-http://www.onyxplatform.org
-https://github.com/onyx-platform/learn-onyx
-https://github.com/onyx-platform/onyx-dashboard
-https://twitter.com/michaeldrogalis
-https://twitter.com/ghaz
-https://twitter.com/garmanarnar
-http://jepsen.io
-https://blog.acolyer.org
-
+[Lambda Island](https://lambdaisland.com)  
 
 # Credits
 
