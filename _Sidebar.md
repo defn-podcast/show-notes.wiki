@@ -1,11 +1,11 @@
 ##Web
-http://defn.audio
+https://defn.audio  
 
 ##Email
-defn.podcast@gmail.com
+defn.podcast@gmail.com  
 
 ##Soundcloud
-https://soundcloud.com/defn-771544745
+https://soundcloud.com/defn-771544745  
 
 ##Twitter
-@DefnPodcast
+@DefnPodcast  
