@@ -25,14 +25,24 @@ EU - Clojured, Berlin
 
 ## Main discussion - Arne  
 
+* Chestnut  
+
+* Clojure Bridge  
+
+* Lambda Island  
+
+* Clojure Script - reframe  
+
 ## Endnotes
 Posting shownotes to defn.audio  
-MP3 on soundcloud  
-Also on itunes  
+MP3 on soundcloud and available on iTunes  
 
 
 ## Links 
+[Chestnut](https://github.com/plexus/chestnut)  
+[Clojure Bridge](http://www.clojurebridge.org)  
 [Lambda Island](https://lambdaisland.com)  
+[ClojureScript reframe](https://github.com/Day8/re-frame)  
 
 # Credits
 
