@@ -1,10 +1,10 @@
 # Pre-Show Preparation
-Phones off / airplane mode
-Check for other buzz / sources of interference
-Check that input is set to the USB MIC
-Check that input is set to MONO
+Phones off / airplane mode  
+Check for other buzz / sources of interference  
+Check that input is set to the USB MIC  
+Check that input is set to MONO  
 
-1 - 2 - 3 CLAP!!
+1 - 2 - 3 CLAP!!  
 
 # Welcome
 
