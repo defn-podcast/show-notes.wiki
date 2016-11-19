@@ -1,5 +1,3 @@
-![logo](https://cloud.githubusercontent.com/assets/120437/20456631/b40d0276-ae7a-11e6-8524-a2605143e279.jpg)
-
 # Pre-Show Preparation
 Phones off / airplane mode  
 Check for other buzz / sources of interference  
