@@ -47,8 +47,9 @@ MP3 on soundcloud and available on iTunes
 # Credits
 
 ### Music
-Thanks to PTZERY for the intro / outro … Melon Hamburger  
-Listen to more via [his SoundCloud](https://soundcloud.com/ptzery)  
+Thanks to youthful exuberance of PTZERY for the intro / outro music
+The track name, chiming with our show theme, is [Melon Hamburger](https://soundcloud.com/ptzery/melon-hamburger)  
+Listen to more of his work via [his SoundCloud](https://soundcloud.com/ptzery)  
 
 ### Design
 Thanks to the fabulous freelance designer, Lubov Soltan for the logo  
