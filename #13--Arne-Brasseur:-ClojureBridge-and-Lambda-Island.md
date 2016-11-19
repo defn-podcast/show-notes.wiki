@@ -56,10 +56,9 @@ Follow her on Twitter [@moolver_sin](https://twitter.com/moolver_sin)
 Check out her work at [Deviant Art](http://moolver-sin.deviantart.com)  
 
 ### Mixing
-Thanks to Wouter for all the help with mixing and fixing of the audio  
+Thanks to Wouter Dullaert for all the help with mixing and fixing of the audio  
 Follow him on Twitter [@wouter](https://twitter.com/wouterdullaert)  
 
 
 
 # BYE
-
