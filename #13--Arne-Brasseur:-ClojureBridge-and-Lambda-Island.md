@@ -51,7 +51,7 @@ Thanks to PTZERY for the intro / outro … Melon Hamburger
 Listen to more via [his SoundCloud](https://soundcloud.com/ptzery)  
 
 ### Design
-Thanks to the fabulous freelance designer, Lubov for the logo  
+Thanks to the fabulous freelance designer, Lubov Soltan for the logo  
 Follow her on Twitter [@moolver_sin](https://twitter.com/moolver_sin)  
 Check out her work at [Deviant Art](http://moolver-sin.deviantart.com)  
 
@@ -62,5 +62,4 @@ Follow him on Twitter [@wouter](https://twitter.com/wouterdullaert)
 
 
 # BYE
-
 
