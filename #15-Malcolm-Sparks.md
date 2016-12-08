@@ -32,17 +32,27 @@ EU - Dutch Clojure Days, Amsterdam (March 2017)
 
 * Yada  
 
-  * Yet another HTTP server?
+  * Motivation 
 
-  * Benefits of HTTP?
+    * did we need yet another HTTP server? Why Aleph over ring?
 
-  * Why is HATEOAS proving so elusive?
+  * Benefits of HTTP? And why is HATEOAS proving so elusive?
 
   * On the details of Yada
 
-  * Resources by function, context provided for callbacks
+    * Resource model - defaults, extensibility by data and functions  
 
-  * When interceptors vs functions?
+    * Routing - based on resources, relationship with bidi (plus explanation of bidi)
+
+    * SSE - real-time notification system over HTTP, hiding in plain sight 
+
+    * Swagger - the good and the bad 
+
+    * Security - resource centred concepts, form-based, integrations with standard schemes
+
+    * Advanced topics - interceptors 
+
+    * Future thoughts on Yada 2.0 (if that's allowed these days!)
 
 
 
