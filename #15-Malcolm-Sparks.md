@@ -20,6 +20,8 @@ Proto REPL though
 More thoughts as we go through the videos in the coming weeks
 
 ## News & Events
+Sad news on the tragically early death of Raynes - I didn't know him but he contributed a lot. RIP.
+
 Upcoming in December  
 EU - ClojureD, Berlin (February 2017)  
 EU - Dutch Clojure Days, Amsterdam (March 2017)  
