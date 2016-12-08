@@ -3,7 +3,7 @@ Phones off / airplane mode
 Check for other buzz / sources of interference  
 
 ^VK ^RM Check that input is set to the USB MIC  
-^VK ^RM Check that input is set to MONO  
+^VK ^RM Check that input is set to MONO (Garage Band)  
 
 1 - 2 - 3 CLAP!!  
 
