@@ -13,25 +13,39 @@ Check that input is set to MONO
 
 ### Show Agenda
 ^VK Follow up
+Arne got a subscriber!
+The conj happened and Rich flames semver to the ground
+Proto REPL though
+More thoughts as we go through the videos in the coming weeks
 
 ## News & Events
 Upcoming in December  
-US - Clojure conj, Texas
-EU - Clojure exchange, London
+EU - ClojureD, Berlin (February 2017)  
+EU - Dutch Clojure Days, Amsterdam (March 2017)  
 
-Upcoming in February  
-EU - Clojured, Berlin  
+## Main discussion - Malcolm  
+
+* Before Clojure ... journey to enlightenment  
+
+* JUXT ... what it is and how it's going  
+
+* Yada  
+
+  * Yet another HTTP server?
+
+  * Benefits of HTTP?
+
+  * Why is HATEOAS proving so elusive?
+
+  * On the details of Yada
+
+  * Resources by function, context provided for callbacks
+
+  * When interceptors vs functions?
 
 
-## Main discussion - Arne  
 
-* Chestnut  
 
-* Clojure Bridge  
-
-* Lambda Island  
-
-* Clojure Script - reframe  
 
 ## Endnotes
 Posting shownotes to defn.audio  
@@ -39,10 +53,7 @@ MP3 on soundcloud and available on iTunes
 
 
 ## Links 
-[Chestnut](https://github.com/plexus/chestnut)  
-[Clojure Bridge](http://www.clojurebridge.org)  
-[Lambda Island](https://lambdaisland.com)  
-[ClojureScript reframe](https://github.com/Day8/re-frame)  
+
 
 # Credits
 
