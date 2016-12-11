@@ -55,17 +55,15 @@ not exactly a question but I'd love if the show touched a little on Malcolm's ta
 
 ### Show Agenda
 ^VK Follow up
-Arne got a subscriber!
-The conj happened and Rich flames semver to the ground
-Proto REPL though
-More thoughts as we go through the videos in the coming weeks
+Arne got a subscriber!  
+The conj happened and Rich flames semver to the ground  
+Proto REPL though  
+More thoughts as we go through the videos in the coming weeks  
 
 ## News & Events
-Sad news on the tragically early death of Raynes - I didn't know him but he contributed a lot. RIP.
+Sad news on the tragically early death of Raynes - I didn't know him but he contributed a lot. RIP.  
 
-Datomic / client / licenses
-
-Semver evicerated
+Datomic / client / licenses  
 
 **Upcoming**  
 EU - ClojureD, Berlin (February 2017)  
