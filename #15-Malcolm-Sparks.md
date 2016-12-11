@@ -12,24 +12,6 @@ Check for other buzz / sources of interference
 ### Introductions (name check)
 ^VK ^RM 
 
-### Show Agenda
-^VK Follow up
-Arne got a subscriber!
-The conj happened and Rich flames semver to the ground
-Proto REPL though
-More thoughts as we go through the videos in the coming weeks
-
-## News & Events
-Sad news on the tragically early death of Raynes - I didn't know him but he contributed a lot. RIP.
-
-Datomic / client / licenses
-
-Semver evicerated
-
-**Upcoming**  
-EU - ClojureD, Berlin (February 2017)  
-EU - Dutch Clojure Days, Amsterdam (March 2017)  
-
 ## Main discussion - Malcolm  
 
 * Before Clojure ... journey to enlightenment  
@@ -70,6 +52,25 @@ Question for Malcolm - has he looked at spec much, and if so does he have any th
 
 **From @anmonteiro on Slack**  
 not exactly a question but I'd love if the show touched a little on Malcolm's talk at ClojuTRE, i.e. what they're doing at JUXT for their website
+
+### Show Agenda
+^VK Follow up
+Arne got a subscriber!
+The conj happened and Rich flames semver to the ground
+Proto REPL though
+More thoughts as we go through the videos in the coming weeks
+
+## News & Events
+Sad news on the tragically early death of Raynes - I didn't know him but he contributed a lot. RIP.
+
+Datomic / client / licenses
+
+Semver evicerated
+
+**Upcoming**  
+EU - ClojureD, Berlin (February 2017)  
+EU - Dutch Clojure Days, Amsterdam (March 2017)  
+
 
 ## Endnotes
 Posting shownotes to defn.audio  
