@@ -22,7 +22,11 @@ More thoughts as we go through the videos in the coming weeks
 ## News & Events
 Sad news on the tragically early death of Raynes - I didn't know him but he contributed a lot. RIP.
 
-Upcoming in December  
+Datomic / client / licenses
+
+Semver evicerated
+
+**Upcoming**  
 EU - ClojureD, Berlin (February 2017)  
 EU - Dutch Clojure Days, Amsterdam (March 2017)  
 
@@ -55,7 +59,6 @@ EU - Dutch Clojure Days, Amsterdam (March 2017)
     * Advanced topics - interceptors 
 
     * Future thoughts on Yada 2.0 (if that's allowed these days!)
-
 
 ## Community questions:
 
