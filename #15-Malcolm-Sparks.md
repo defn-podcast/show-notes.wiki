@@ -59,13 +59,13 @@ EU - Dutch Clojure Days, Amsterdam (March 2017)
 
 ## Community questions:
 
-*From @RobStuttaford on Twitter*
+**From @RobStuttaford on Twitter**  
 @DefnPodcast @malcolmsparks curious how Juxt hires Clj devs. Do you train them up? Hire seasoned pros? If you train, what's that look like?
 
-*From @shaun-mahood on Slack*
+**From @shaun-mahood on Slack**  
 Question for Malcolm - has he looked at spec much, and if so does he have any thoughts on how things would change in yada if yada were to replace schema with spec? Might be a crappy question so feel free to improve it :)
 
-* From anmonteiro on Slack*  
+**From anmonteiro on Slack**  
 not exactly a question but I'd love if the show touched a little on Malcolm's talk at ClojuTRE, i.e. what they're doing at JUXT for their website
 
 ## Endnotes
