@@ -16,7 +16,9 @@
 
 * Increase the Input volume on the mic of needed
 
-# Guests - help them to produce clean recordings
+# Guests
+
+* Help them to produce clean recordings
 
 * Instruct against KEYBOARDS / TYPING
 
