@@ -30,5 +30,4 @@
 
   * Not too low - will result in a poor quality source, hard to mix
 
-* Increase the Input volume on the mic of needed
-
+* Increase the Input volume on the mic as needed (**good results with 100%**)
