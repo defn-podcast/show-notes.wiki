@@ -20,8 +20,6 @@
 
 * Help them to produce clean recordings
 
-* Instruct against KEYBOARDS / TYPING
-
-* Instruct against tapping / fiddling
+* Instruct against TYPING / tapping / fiddling
 
 
