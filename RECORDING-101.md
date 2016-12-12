@@ -1,6 +1,6 @@
 # Source
 
-### Select the correct INPUT SOURCE - USB Microphone
+* Select the correct INPUT SOURCE - USB Microphone
 
 # GarageBand
 
