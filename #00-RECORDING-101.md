@@ -12,13 +12,11 @@
 
 * We can create a patch with those presets
 
-## LONGER, BORING
-
-### Source
+## Source
 
 * Select the correct INPUT SOURCE - USB Microphone
 
-### GarageBand
+## GarageBand
 
 * In GarageBand record in MONO with feedback protection
 
