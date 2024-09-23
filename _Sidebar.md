@@ -6,6 +6,9 @@ https://defn.audio
 ##Email
 defn.podcast@gmail.com  
 
+##Zencastr
+https://zencastr.com/defn
+
 ##Soundcloud
 https://soundcloud.com/defn-771544745  
 
