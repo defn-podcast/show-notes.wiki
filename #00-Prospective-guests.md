@@ -22,3 +22,13 @@
 - What are some of the signs that abstraction might be premature? What are some of the signs that you probably need to start thinking about introducing abstraction?
 - How does abstraction relate to simplicity, which you've written about in your book "Grokking Simplicity"?
 - How does abstraction come into play in your upcoming book, "[Runnable Specifications](https://ericnormand.me/domain-modeling)"?
+
+##  Joakim Tengstrand 
+
+primary author of polylith
+
+**Questions:**
+- wtaf is it?
+
+
+
