@@ -37,3 +37,16 @@ author of plugins for Vim
 **Questions:**
 - why do you hate yourself?
 
+## Lu / todepond
+
+author of many things, co-host of the Future of Coding
+
+**Questions:**
+- why are you so epic?
+
+## Chris McCormack
+
+author of stuff using nbb
+
+**Questions:**
+- why do you hate Josh?
