@@ -30,5 +30,10 @@ primary author of polylith
 **Questions:**
 - wtaf is it?
 
+## Oliver Caldwell
 
+author of plugins for Vim 
+
+**Questions:**
+- why do you hate yourself?
 
